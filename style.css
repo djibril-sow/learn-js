@@ -1,85 +1,128 @@
-/* Global layout */
-html,body{
-	height:100%;
-}
-body{
-	margin:0;
-	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
-	background: linear-gradient(180deg,#f8fafc 0%, #eef2f7 100%);
-	color:#111827;
-	-webkit-font-smoothing:antialiased;
-	-moz-osx-font-smoothing:grayscale;
-	padding:2rem 1rem;
-	display:flex;
-	flex-direction:column;
-	align-items:center;
+/* Global */
+html,
+body {
+    min-height: 100%;
 }
 
-h1{
-	margin:0 0 .5rem 0;
-	font-size:2rem;
-	color:#0f172a;
-	text-align:center;
+body {
+    margin: 0;
+    padding: 2rem 1rem;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+    color: #111827;
 }
 
-p{
-	max-width:900px;
-	margin:.25rem auto 1rem auto;
-	color:#374151;
-	line-height:1.5;
-	text-align:center;
+/* Titre */
+h1,
+h2,
+h3 {
+    color: #0f172a;
+    text-align: center;
 }
 
-#message{
-	margin-bottom:.5rem;
-	color:#6b7280;
+/* Message */
+#message {
+    text-align: center;
+    color: #6b7280;
 }
 
-/* Table styling */
-table{
-	width:100%;
-	max-width:900px;
-	border-collapse:collapse;
-	margin:1rem auto;
-	background:#fff;
-	border-radius:10px;
-	box-shadow:0 6px 18px rgba(15,23,42,0.08);
-	overflow:hidden;
+/* Cartes Bootstrap */
+.card {
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
 }
 
-thead th{
-	background:linear-gradient(90deg,#6366f1,#60a5fa);
-	color:#fff;
-	text-align:left;
-	padding:14px 18px;
-	font-weight:600;
-	font-size:14px;
+.card-body {
+    padding: 2rem;
 }
 
-tbody td{
-	padding:12px 18px;
-	border-top:1px solid #eef2f7;
-	color:#111827;
-	font-size:15px;
+/* Tableau */
+table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
 }
 
-tbody tr:nth-child(even){
-	background:#fbfdff;
+thead th {
+    background: linear-gradient(90deg, #6366f1, #60a5fa) !important;
+    color: white !important;
+    text-align: center;
 }
 
-#moyenne1{
-	text-align:center;
-	font-weight:700;
-	color:#065f46;
+tbody td {
+    text-align: center;
+    vertical-align: middle;
 }
 
-/* Small screen tweaks */
-@media (max-width:620px){
-	h1{font-size:1.4rem}
-	thead th, tbody td{padding:10px 12px; font-size:14px}
-	body{padding:1rem}
+tbody tr:hover {
+    background-color: #f8fafc;
+    transition: 0.3s;
 }
 
-/* Utility */
-.muted{color:#6b7280}
+#moyenne1 {
+    font-weight: bold;
+    color: #065f46;
+}
 
+/* Formulaire IMC */
+.form-control {
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.btn-primary {
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: 600;
+}
+
+/* Résultat IMC */
+#resultat {
+    border-radius: 16px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 500;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* Animation */
+#resultat {
+    transition: all .3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    body {
+        padding: 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .card-body {
+        padding: 1.25rem;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
+
+/* Couleurs personnalisées */
+.alert-primary {
+    background: #ede9fe !important;
+    color: #5b21b6 !important;
+}
+
+.alert-info {
+    background: #dbeafe !important;
+    color: #1d4ed8 !important;
+}
+
+.alert-secondary {
+    background: #f3f4f6 !important;
+    color: #374151 !important;
+}
